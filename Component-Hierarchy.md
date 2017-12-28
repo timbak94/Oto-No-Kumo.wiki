@@ -1,20 +1,20 @@
 # Functional Component Hierarchy 
-* Root 
+* Root (1/4)
    * App 
       * NavBar 
       * MainPage 
       * FooterMusicPlayer
 
-# Nav Bar 
+# Nav Bar (1/3)
 * NavBar 
    * SessionButtonsContainer
    * SessionButtons
 
-# Session Form 
+# Session Form (1/2)
 * SessionFormContainer
    * SessionFrom
 
-# Profile
+# Profile (1/5)
 * AlbumsIndexContainer
    * AlbumIndex
       * AlbumIndexItem
@@ -24,11 +24,11 @@
 * PlaylistsIndexContainer
    * PlaylistIndex
       * TrackIndexItem
-* LikedTracksIndexContainer
+* LikedTracksIndexContainer (1/11)
    * LikedTracksIndex
       * TrackIndexItem
 
-# Track Show 
+# Track Show (1/7)
 * TrackShowContainer
    * TrackShow
    * CommentFormContainer
@@ -36,13 +36,13 @@
    * CommentIndexContainer
       * CommentIndex
          * CommentIndexItem
-# Album Show 
+# Album Show (1/8)
 * AlbumShowContainer
    * TrackShowContainer
    * TrackIndexContainer 
       * TrackIndexItem
 
-# Footer Music Player 
+# Footer Music Player (1/10)
 * FooterMusicPlayerContainer
    * TrackProgress
       * TrackProgressButton
