@@ -18,5 +18,5 @@ Oto No Kumo, a SoundCloud clone, is an online music-hosting service where users 
 * Users can leave comments on songs, whether or not the song belongs to them
 
 ### 7. User Page 
-* Users will have their own page where their uploaded tracks/albums, created playlists, or liked songs will be listed either publicly or privately. 
+* Users will have their own page where their uploaded tracks/albums and created playlists will be listed either publicly or privately. 
 
